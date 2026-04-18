@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartStudy Hub</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header>
+        <h1>Welcome to SmartStudy Hub</h1>
+        <nav>
+            <ul>
+                <li><a href="{% url 'home' %}">Home</a></li>
+                <li><a href="{% url 'login' %}">Login</a></li>
+                <li><a href="{% url 'register' %}">Register</a></li>
+                <li><a href="{% url 'premium' %}">Premium Content</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Available Study Materials</h2>
+            <p>Access previous year question papers and important questions to enhance your study experience.</p>
+            <ul>
+                <li><a href="{% url 'papers_list' %}">View Question Papers</a></li>
+                <li><a href="{% url 'important_questions' %}">View Important Questions</a></li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 RNS Institute of Technology. All rights reserved.</p>
+    </footer>
+</body>
+</html>
